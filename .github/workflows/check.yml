@@ -1,0 +1,23 @@
+name: COX1 launch checks
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  launch:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Install and run tests on Windows
+        if: runner.os == 'Windows'
+        shell: cmd
+        run: call COX1.bat --check
+      - name: Install and run tests on macOS
+        if: runner.os == 'macOS'
+        run: ./COX1.command --check

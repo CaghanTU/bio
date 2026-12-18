@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>COX1 Lab · Sequence analysis</title>
+<link rel="stylesheet" href="/ui.css">
+<link rel="stylesheet" href="/live.css">
+<script defer src="/live.js"></script>
+<script defer src="/experiments.js"></script>
+<script defer src="/ui.js"></script>
+</head>
+<body>
+<header><div class="wrap top">
+<a href="#live" class="brand" aria-label="COX1 Lab home">
+<svg viewBox="0 0 36 36" width="36" height="36" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"><g transform="rotate(38 18 18)"><path d="M9 2C9 18 27 18 27 34M27 2C27 18 9 18 9 34"/><path d="M10 6H26M13 12H23M13 24H23M10 30H26" stroke-width="2.3"/></g></svg>
+<span>COX1 <b>Lab</b></span></a>
+<nav id="tabs" aria-label="Main navigation"></nav>
+<div class="actions"><span class="signal"><i></i>Local</span><button id="export">Export</button></div>
+</div></header>
+<main class="wrap">
+<div class="intro"><div><h1></h1><p id="subtitle"></p></div>
+</div>
+
+<div id="content" aria-live="polite">Loading results…</div>
+<div id="pairTab" aria-live="polite"></div>
+<footer><span>CENG461 &nbsp; / &nbsp; Bioinformatics</span><span id="source"></span></footer>
+</main>
+<dialog aria-label="Export results"><div class="panelTitle"><h2>Export results</h2><button id="close" aria-label="Close">✕</button></div><div id="files"></div>
+</dialog>
+</body></html>
